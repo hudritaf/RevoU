@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test RevoU Bootcamp</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <!-- Kalo mau pake tailwind tidak perlu unduh buka web tailwind klik Play CDN, copy script nya dan tempel. -->
+    <p class="text-3xl pb-4 text-blue-500 font-bold
+    pl-6 pt-6 bg-yellow-200">Hello World!</p>
+    <hr/>
+    <p>Hello, My name is <br/>Hudri</p>
+    <!-- Ini Komentar -->
+    <h1>Ini Heading 1</h1>
+    <h2>Ini Heading 2</h2>
+    <h3>Ini Heading 3</h3>
+    <h4>Ini Heading 4</h4>
+    <h5>Ini Heading 5</h5>
+    <h6>Ini Heading 6</h6>
+    <p>Teks ini ada <b>Boldnya</b>, <i>Italic</i> nya</p>
+    <p>Ini tulisan yang ke <sub>bawah</sub>, ini ke <sup>atas</sup></p>
+        <h1>Bullet Points</h1>
+        <!-- Unordered list -->
+    <ul type="disc">
+        <li>Pisang <p>Ini adalah buah - buahan.</p></li>
+        <li>Apel</li>
+        <!-- list item -->
+        <li>Mangga</li>
+    </ul>
+    <h1>Urutan Angka</h1>
+    <p>Cara menjalankan HTML pakai vscode:</p>
+    <!-- Ordered list -->
+     <ol type="I">
+        <li>Buka Vscode</li>
+        <li>Open folder project</li>
+        <li>Buat file index.html</li>
+        <li>Jalankan dengan live preview dari microsoft</li>
+     </ol>
+
+     <h1>Table</h1>
+     <table border="1">
+        <thead>
+            <tr>
+                <th>Company</th>
+                <th>Contact</th>
+                <th>Country</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Alkepret 1</td>
+                <td>Alkepret email</td>
+                <td>Alkepret Negaranya</td>
+            </tr>
+            <tr>
+                <td>Bujang 2</td>
+                <td>Bujang email</td>
+                <td>Bujang Negaranya</td>
+            </tr>
+        </tbody>
+
+        <h1>Gambar</h1>
+        <!-- Posisi nya didalam folder yang sama dengan projectnya -->
+        <img src="/images/download.png" width="300px" height="300px" alt="Logo Free">
+
+        <!-- image nya dari URL luar -->
+        <img src="https://cloudinary-marketing-res.cloudinary.com/images/w_1000,c_scale/v1679921049/Image_URL_header/Image_URL_header-png?_i=AA"
+        width="500px" height="250px" alt="image URL">
+     </table>
+
+     <h1>Link</h1>
+     <p>ini adalah link ke <a href="https://www.revou.co/?utm_source=sem&utm_medium=cpc&utm_campaign=direct&utm_content=id_fp_branded_high_conversion_revou--revou_e_c--679890953278&gad_source=1&gad_campaignid=20753000855&gbraid=0AAAAABUZEVtZaahPQ-fyccPmeJjNfD2-h&gclid=CjwKCAiA95fLBhBPEiwATXUsxNgrQFiZuXoWlX52Fu2dGnOTMg1-AMeMOnWPM76X8UuwbphUdVT82xoCQoQQAvD_BwE" target="_blank">RevoU</a></p>
+     <a href="./second.html">Second HTML</a>
+     <a href="#lorem">Go To Lorem</a>
+
+     <h1>Form Contact Us</h1>
+     <form action="">
+        <label>Name : </label>
+        <input type="text">
+        <br/><br/>
+        <label>Umur : </label>
+        <input type="number" min="0" max="120">
+        <br/><br/>
+        <label>Password :</label>
+        <input type="password"><br/><br/>
+        <label>Jenis Kelamin :</label>
+        <input type="radio" value="male" name="jenis-kelamin">Laki - laki
+        <input type="radio" value="female" name="jenis-kelamin">Perempuan
+        <br/><br/>
+        <label>Makanan Favorit :</label>
+        <select>
+            <option value="sate">Sate</option>
+            <option value="ayam">Ayam</option>
+            <option value="bakso">Bakso</option>
+            <option value="mie-ayam">Mie ayam</option>
+        </select>
+        <label>Comment :</label>
+        <textarea rows="5"
+        cols="30" placeholder="Tulis Komentar Disini.."></textarea>
+        <br/>
+        <input type="checkbox" name="" id="">Saya setuju dengan syarat dan ketentuan ini.
+        <!-- Cara submit -->
+        <input type="submit" value="Kirim">
+        <!-- Cara Button -->
+         <button type="submit">Send</button>
+
+     </form>
+    <p id="lorem">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quo mollitia eligendi labore. Harum aliquid sit commodi quisquam placeat ea neque sequi necessitatibus deserunt consequuntur, fugit animi quos, dicta veritatis earum.</p>
+
+</body>
+</html>
